@@ -1,0 +1,2 @@
+[  5]   0.00-30.01  sec  5.71 GBytes  1.63 Gbits/sec  5875             sender
+[  5]   0.00-30.02  sec  5.71 GBytes  1.63 Gbits/sec                  receiver

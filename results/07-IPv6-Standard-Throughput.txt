@@ -1,0 +1,2 @@
+[  5]   0.00-30.01  sec  2.73 GBytes   782 Mbits/sec  147             sender
+[  5]   0.00-30.02  sec  2.73 GBytes   781 Mbits/sec                  receiver

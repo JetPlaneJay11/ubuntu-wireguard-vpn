@@ -1,0 +1,11 @@
+*.key
+*.conf
+*.pcap*
+*.tar.gz
+*.zip
+.env*
+logs/
+results/*
+!results/0[1-4]-IPv[46]-*-Latency.txt
+!results/0[5-8]-IPv[46]-*-Throughput.txt
+captures/

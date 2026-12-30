@@ -1,0 +1,35 @@
+========================================================
+       WIREGUARD VPN PERFORMANCE ANALYSIS
+========================================================
+Generated: 2026-12-29 16:33:25
+Environment: VirtualBox Ubuntu Home Lab
+Protocol: TCP
+Throughput test duration: 30 seconds
+Latency samples: 50 per test
+
+--------------------------------------------------------
+IPv4 PERFORMANCE COMPARISON
+--------------------------------------------------------
+Standard throughput:      1630.00 Mbps
+WireGuard throughput:     133.00 Mbps
+Throughput retained:      8.16%
+Throughput reduction:     91.84%
+Standard latency:         0.677 ms
+WireGuard latency:        1.523 ms
+Additional latency:       0.846 ms
+
+--------------------------------------------------------
+IPv6 PERFORMANCE COMPARISON
+--------------------------------------------------------
+Standard throughput:      781.00 Mbps
+WireGuard throughput:     138.00 Mbps
+Throughput retained:      17.67%
+Throughput reduction:     82.33%
+Standard latency:         0.702 ms
+WireGuard latency:        1.748 ms
+Additional latency:       1.046 ms
+
+========================================================
+PASS: All eight benchmark files processed.
+Results reflect this virtual lab and individual test runs.
+========================================================
